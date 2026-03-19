@@ -56,7 +56,7 @@
     "zod": "^4.1.8"
   },
   "devDependencies": {
-    "@anthropic-ai/claude-code": "^1.0.112",
+    "@anthropic-ai/claude-code": "^2.1.53",
     "@hono/zod-validator": "^0.7.2",
     "@types/eventsource": "^3.0.0",
     "@types/express": "^5.0.0",
