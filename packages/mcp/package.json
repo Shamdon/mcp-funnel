@@ -50,7 +50,7 @@
     "eventsource": "^4.0.0",
     "rfdc": "^1.4.1",
     "safe-stable-stringify": "^2.5.0",
-    "smol-toml": "^1.4.2",
+    "smol-toml": "^1.6.1",
     "uuid": "^13.0.0",
     "ws": "^8.18.3",
     "zod": "^4.1.8"

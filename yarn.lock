@@ -5369,7 +5369,7 @@ __metadata:
     globby: "npm:^14.1.0"
     rfdc: "npm:^1.4.1"
     safe-stable-stringify: "npm:^2.5.0"
-    smol-toml: "npm:^1.4.2"
+    smol-toml: "npm:^1.6.1"
     tsx: "npm:^4.20.5"
     typescript: "npm:^5.9.2"
     uuid: "npm:^13.0.0"
@@ -7037,10 +7037,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"smol-toml@npm:^1.4.2":
-  version: 1.4.2
-  resolution: "smol-toml@npm:1.4.2"
-  checksum: 10c0/e01e5f249b1ad852d09aa22f338a6cb3896ac35c92bf0d35744ce1b1e2f4b67901d4a0e886027617a2a8aa9f1a6c67c919c41b544c4aec137b6ebe042ca10d36
+"smol-toml@npm:^1.6.1":
+  version: 1.6.1
+  resolution: "smol-toml@npm:1.6.1"
+  checksum: 10c0/511a78722f99c7616fdb46af708de3d7e81434b5a3d58061166da73f28bfc6cae4f0cd04683f60515b9c490cd10152fce72287c960b337419c0299cc1f0f2a22
   languageName: node
   linkType: hard
 
