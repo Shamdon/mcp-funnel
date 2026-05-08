@@ -1245,7 +1245,7 @@ __metadata:
     "@types/node": "npm:^24.3.2"
     "@types/ws": "npm:^8.18.1"
     esbuild: "npm:^0.25.9"
-    hono: "npm:^4.9.7"
+    hono: "npm:^4.12.16"
     mcp-funnel: "workspace:*"
     tsx: "npm:^4.20.5"
     type-fest: "npm:^5.0.1"
@@ -4506,10 +4506,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:^4.9.7":
-  version: 4.9.7
-  resolution: "hono@npm:4.9.7"
-  checksum: 10c0/089184660a9211ea216ab95bafa45260e371651cb019db49828064b7982b0ae61cc3c4715324bfeb9037aa2460c39ffa2c91d84ad0c8d500fa77cbcc7fc07a8f
+"hono@npm:^4.12.16":
+  version: 4.12.18
+  resolution: "hono@npm:4.12.18"
+  checksum: 10c0/b0b9688fd9e41a1847b077d579dc0e92a28b67c247c6ee7d1e751c0bae269824c30c7773feff1a2874e40ea36a3d2f9d1fc5ba618a28ecdf2ca1b33ed2473864
   languageName: node
   linkType: hard
 
