@@ -15,7 +15,7 @@
     "@hono/zod-validator": "^0.7.2",
     "hono": "^4.9.7",
     "mcp-funnel": "workspace:*",
-    "ws": "^8.18.3",
+    "ws": "^8.20.1",
     "zod": "^4.1.8"
   },
   "devDependencies": {
